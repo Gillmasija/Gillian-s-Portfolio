@@ -184,6 +184,20 @@ window.PORTFOLIO_PROJECTS = {
     ],
     teaching: [
         {
+            title: "StudyStride — Weekly Study Planner",
+            desc: "Browser-local weekly study planner that turns a time goal into specific sessions, tracks completed minutes, and provides a print-friendly weekly review.",
+            href: "https://github.com/Gillmasija/studystride",
+            lang: "JavaScript",
+            outcome: "Private weekly study sessions with progress totals and sample data.",
+        },
+        {
+            title: "CourseCompass — Course-Load Planner",
+            desc: "Browser-local course-load planner that converts credits, priorities, and a weekly budget into a deterministic whole-hour study allocation.",
+            href: "https://github.com/Gillmasija/coursecompass",
+            lang: "JavaScript",
+            outcome: "Explainable study-time allocation with local backup and restore.",
+        },
+        {
             title: "RubricKit — Feedback Workspace",
             desc: "Browser-local rubric builder for teachers: set weighted criteria, score anonymous samples, save progress, and print clear learner feedback.",
             href: "https://github.com/Gillmasija/rubrickit",
